@@ -1,0 +1,63 @@
+### 비밀값 · 로컬 환경 ##############################################
+# 접속 정보·비밀번호 (예시 파일만 커밋)
+.env
+.env.*
+!.env.example
+*.local.yml
+*.local.yaml
+*.local.properties
+application-*-secret.yml
+application-*-secret.yaml
+
+# 인증서·키 저장소
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pem
+*.key
+
+# Claude Code 개인 설정 (프로젝트 스킬 .claude/skills/ 는 커밋)
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md
+
+### 빌드 산출물 ######################################################
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Gradle Kotlin DSL (build-logic) 캐시
+.kotlin/
+
+### IDE · 에디터 #####################################################
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+# VS Code, Vim 등
+.vscode/
+*.swp
+*~
+
+### 실행 중 생기는 파일 ##############################################
+# 로그 (p6spy, JVM 크래시 로그 hs_err_pid*.log 포함)
+*.log
+logs/
+
+# 성능 측정 중 생기는 대용량 덤프 (결과 요약은 docs/06-performance/results 에 md 로 남긴다)
+*.hprof
+*.jfr
+
+### OS ###############################################################
+.DS_Store
+Thumbs.db
+desktop.ini
